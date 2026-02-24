@@ -1,0 +1,436 @@
+[2026-02-24 09:34:23] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 09:34:25] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 09:34:27] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 09:34:27] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 09:34:27] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 09:34:31] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 09:34:32] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 09:34:33] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 09:34:33] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 09:34:35] [INFO] pages.HomePage - Result 1 ? Name: Glove Relocations, Address: Thiruvanmiyur, Chennai, 600041
+[2026-02-24 09:34:35] [INFO] pages.HomePage - Result 2 ? Name: Idea World Wide Packeers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 09:34:35] [INFO] pages.HomePage - Result 3 ? Name: Sai Cargo Packers & Movers, Address: Kottivakkam, Chennai, 600096
+[2026-02-24 09:34:35] [INFO] pages.HomePage - Result 4 ? Name: Rajdhani Domestic & International Packers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 09:34:35] [INFO] pages.HomePage - Result 5 ? Name: The Chennai Express, Address: Madhavaram, Chennai, 600060
+[2026-02-24 09:34:36] [INFO] pages.HomePage - Navigated back to base url
+[2026-02-24 09:34:36] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_PASSED_1771905876689.png
+[2026-02-24 09:34:46] [INFO] pages.FreeListing - FreeListing page initialized.
+[2026-02-24 09:34:46] [INFO] pages.FreeListing - 'List Your Business' visible: true
+[2026-02-24 09:34:46] [INFO] pages.FreeListing - Clicking 'List Your Business' link
+[2026-02-24 09:34:49] [INFO] pages.FreeListing - Mobile number input visible: true
+[2026-02-24 09:34:49] [INFO] pages.FreeListing - Typing mobile number: 1234
+[2026-02-24 09:34:49] [INFO] pages.FreeListing - 'Send OTP' button visible: true
+[2026-02-24 09:34:49] [INFO] pages.FreeListing - Clicking 'Send OTP' button
+[2026-02-24 09:34:49] [INFO] pages.FreeListing - Error message element visible: true
+[2026-02-24 09:34:49] [INFO] pages.FreeListing - Captured error message: Enter a valid mobile number (10 digits starting with 6-9.)
+[2026-02-24 09:34:49] [INFO] pages.FreeListing - Navigated back to base URL: https://www.sulekha.com/
+[2026-02-24 09:34:50] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Verify_error_message_on_invalid_number_registration_PASSED_1771905890083.png
+[2026-02-24 09:34:57] [INFO] pages.GymPage - GymPage initialized
+[2026-02-24 09:34:57] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 09:34:57] [INFO] pages.HomePage - Setting location to: Hyderabad
+[2026-02-24 09:34:58] [INFO] pages.HomePage - Location selected ? input value now: Hyderabad
+[2026-02-24 09:34:58] [INFO] pages.HomePage - Searching for service: Gyms
+[2026-02-24 09:34:59] [INFO] pages.HomePage - Service typed in search box: Gyms
+[2026-02-24 09:35:01] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Gyms
+[2026-02-24 09:35:01] [INFO] pages.GymPage - Attempting to sort by 'Sulekha Score'...
+[2026-02-24 09:35:02] [INFO] pages.GymPage - Clicked sort button (id='sort-btn')
+[2026-02-24 09:35:02] [INFO] pages.GymPage - Selected 'Sulekha Score' (input#sort1)
+[2026-02-24 09:35:02] [INFO] pages.GymPage - Clicked the 'Enquire/Apply' button near sort section
+[2026-02-24 09:35:03] [INFO] pages.GymPage - Results container located after sorting
+[2026-02-24 09:35:03] [INFO] pages.GymPage - Response Time: 30 Mins, Recently Enquired Users: 100+
+[2026-02-24 09:35:03] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Capture_the_Response_Time_and_Recently_Enquired_Users_for_Top_Gym_Listing_PASSED_1771905903971.png
+[2026-02-24 09:35:13] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 09:35:14] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 09:35:16] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 09:35:16] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 09:35:16] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 09:35:19] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 09:35:19] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 09:35:21] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 09:35:21] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 09:35:22] [INFO] pages.HomePage - Result 1 ? Name: Glove Relocations, Address: Thiruvanmiyur, Chennai, 600041
+[2026-02-24 09:35:22] [INFO] pages.HomePage - Result 2 ? Name: Idea World Wide Packeers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 09:35:22] [INFO] pages.HomePage - Result 3 ? Name: Sai Cargo Packers & Movers, Address: Kottivakkam, Chennai, 600096
+[2026-02-24 09:35:22] [INFO] pages.HomePage - Result 4 ? Name: Rajdhani Domestic & International Packers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 09:35:22] [INFO] pages.HomePage - Result 5 ? Name: The Chennai Express, Address: Madhavaram, Chennai, 600060
+[2026-02-24 09:35:23] [INFO] pages.HomePage - Navigated back to base url
+[2026-02-24 09:35:24] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_PASSED_1771905924124.png
+[2026-02-24 09:35:31] [INFO] pages.FreeListing - FreeListing page initialized.
+[2026-02-24 09:35:31] [INFO] pages.FreeListing - 'List Your Business' visible: true
+[2026-02-24 09:35:31] [INFO] pages.FreeListing - Clicking 'List Your Business' link
+[2026-02-24 09:35:33] [INFO] pages.FreeListing - Mobile number input visible: true
+[2026-02-24 09:35:33] [INFO] pages.FreeListing - Typing mobile number: 1234
+[2026-02-24 09:35:33] [INFO] pages.FreeListing - 'Send OTP' button visible: true
+[2026-02-24 09:35:33] [INFO] pages.FreeListing - Clicking 'Send OTP' button
+[2026-02-24 09:35:33] [INFO] pages.FreeListing - Error message element visible: true
+[2026-02-24 09:35:33] [INFO] pages.FreeListing - Captured error message: Enter a valid mobile number (10 digits starting with 6-9.)
+[2026-02-24 09:35:33] [INFO] pages.FreeListing - Navigated back to base URL: https://www.sulekha.com/
+[2026-02-24 09:35:33] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Verify_error_message_on_invalid_number_registration_PASSED_1771905933880.png
+[2026-02-24 09:35:39] [INFO] pages.GymPage - GymPage initialized
+[2026-02-24 09:35:39] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 09:35:39] [INFO] pages.HomePage - Setting location to: Hyderabad
+[2026-02-24 09:35:41] [INFO] pages.HomePage - Location selected ? input value now: Hyderabad
+[2026-02-24 09:35:41] [INFO] pages.HomePage - Searching for service: Gyms
+[2026-02-24 09:35:41] [INFO] pages.HomePage - Service typed in search box: Gyms
+[2026-02-24 09:35:43] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Gyms
+[2026-02-24 09:35:44] [INFO] pages.GymPage - Attempting to sort by 'Sulekha Score'...
+[2026-02-24 09:35:44] [INFO] pages.GymPage - Clicked sort button (id='sort-btn')
+[2026-02-24 09:35:44] [INFO] pages.GymPage - Selected 'Sulekha Score' (input#sort1)
+[2026-02-24 09:35:45] [INFO] pages.GymPage - Clicked the 'Enquire/Apply' button near sort section
+[2026-02-24 09:35:45] [INFO] pages.GymPage - Results container located after sorting
+[2026-02-24 09:35:45] [INFO] pages.GymPage - Response Time: 30 Mins, Recently Enquired Users: 100+
+[2026-02-24 09:35:46] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Capture_the_Response_Time_and_Recently_Enquired_Users_for_Top_Gym_Listing_PASSED_1771905946136.png
+[2026-02-24 13:44:36] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:44:38] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 13:44:41] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 13:44:41] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 13:44:41] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 13:44:45] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 13:44:46] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 13:44:47] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 13:44:47] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 13:44:56] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_FAILED_1771920896194.png
+[2026-02-24 13:45:08] [INFO] pages.FreeListing - FreeListing page initialized.
+[2026-02-24 13:45:08] [INFO] pages.FreeListing - 'List Your Business' visible: true
+[2026-02-24 13:45:08] [INFO] pages.FreeListing - Clicking 'List Your Business' link
+[2026-02-24 13:45:12] [INFO] pages.FreeListing - Mobile number input visible: true
+[2026-02-24 13:45:12] [INFO] pages.FreeListing - Typing mobile number: 1234
+[2026-02-24 13:45:12] [INFO] pages.FreeListing - 'Send OTP' button visible: true
+[2026-02-24 13:45:12] [INFO] pages.FreeListing - Clicking 'Send OTP' button
+[2026-02-24 13:45:12] [INFO] pages.FreeListing - Error message element visible: true
+[2026-02-24 13:45:12] [INFO] pages.FreeListing - Captured error message: Enter a valid mobile number (10 digits starting with 6-9.)
+[2026-02-24 13:45:12] [INFO] pages.FreeListing - Navigated back to base URL: https://www.sulekha.com/
+[2026-02-24 13:45:12] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Verify_error_message_on_invalid_number_registration_PASSED_1771920912844.png
+[2026-02-24 13:45:23] [INFO] pages.GymPage - GymPage initialized
+[2026-02-24 13:45:23] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:45:23] [INFO] pages.HomePage - Setting location to: Hyderabad
+[2026-02-24 13:45:25] [INFO] pages.HomePage - Location selected ? input value now: Hyderabad
+[2026-02-24 13:45:25] [INFO] pages.HomePage - Searching for service: Gyms
+[2026-02-24 13:45:25] [INFO] pages.HomePage - Service typed in search box: Gyms
+[2026-02-24 13:45:30] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Gyms
+[2026-02-24 13:45:31] [INFO] pages.GymPage - Attempting to sort by 'Sulekha Score'...
+[2026-02-24 13:45:32] [INFO] pages.GymPage - Clicked sort button (id='sort-btn')
+[2026-02-24 13:45:32] [INFO] pages.GymPage - Selected 'Sulekha Score' (input#sort1)
+[2026-02-24 13:45:32] [INFO] pages.GymPage - Clicked the 'Enquire/Apply' button near sort section
+[2026-02-24 13:45:33] [INFO] pages.GymPage - Results container located after sorting
+[2026-02-24 13:45:33] [INFO] pages.GymPage - Response Time: 30 Mins, Recently Enquired Users: 100+
+[2026-02-24 13:45:33] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Capture_the_Response_Time_and_Recently_Enquired_Users_for_Top_Gym_Listing_PASSED_1771920933760.png
+[2026-02-24 13:45:45] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:45:45] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 13:45:47] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 13:45:47] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 13:45:48] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 13:45:51] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 13:45:52] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 13:45:54] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 13:45:54] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 13:45:56] [INFO] pages.HomePage - Result 1 ? Name: Glove Relocations, Address: Thiruvanmiyur, Chennai, 600041
+[2026-02-24 13:45:56] [INFO] pages.HomePage - Result 2 ? Name: Idea World Wide Packeers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:45:56] [INFO] pages.HomePage - Result 3 ? Name: Sai Cargo Packers & Movers, Address: Kottivakkam, Chennai, 600096
+[2026-02-24 13:45:56] [INFO] pages.HomePage - Result 4 ? Name: Rajdhani Domestic & International Packers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:45:56] [INFO] pages.HomePage - Result 5 ? Name: The Chennai Express, Address: Madhavaram, Chennai, 600060
+[2026-02-24 13:45:57] [INFO] pages.HomePage - Navigated back to base url
+[2026-02-24 13:45:58] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_PASSED_1771920958018.png
+[2026-02-24 13:46:12] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:46:14] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 13:46:16] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 13:46:16] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 13:46:17] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 13:46:20] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 13:46:20] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 13:46:22] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 13:46:22] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 13:46:25] [INFO] pages.HomePage - Result 1 ? Name: Glove Relocations, Address: Thiruvanmiyur, Chennai, 600041
+[2026-02-24 13:46:25] [INFO] pages.HomePage - Result 2 ? Name: Idea World Wide Packeers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:46:25] [INFO] pages.HomePage - Result 3 ? Name: Sai Cargo Packers & Movers, Address: Kottivakkam, Chennai, 600096
+[2026-02-24 13:46:25] [INFO] pages.HomePage - Result 4 ? Name: Rajdhani Domestic & International Packers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:46:25] [INFO] pages.HomePage - Result 5 ? Name: The Chennai Express, Address: Madhavaram, Chennai, 600060
+[2026-02-24 13:46:26] [INFO] pages.HomePage - Navigated back to base url
+[2026-02-24 13:46:26] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_PASSED_1771920986760.png
+[2026-02-24 13:46:34] [INFO] pages.FreeListing - FreeListing page initialized.
+[2026-02-24 13:46:34] [INFO] pages.FreeListing - 'List Your Business' visible: true
+[2026-02-24 13:46:34] [INFO] pages.FreeListing - Clicking 'List Your Business' link
+[2026-02-24 13:46:37] [INFO] pages.FreeListing - Mobile number input visible: true
+[2026-02-24 13:46:37] [INFO] pages.FreeListing - Typing mobile number: 1234
+[2026-02-24 13:46:37] [INFO] pages.FreeListing - 'Send OTP' button visible: true
+[2026-02-24 13:46:37] [INFO] pages.FreeListing - Clicking 'Send OTP' button
+[2026-02-24 13:46:38] [INFO] pages.FreeListing - Error message element visible: true
+[2026-02-24 13:46:38] [INFO] pages.FreeListing - Captured error message: Enter a valid mobile number (10 digits starting with 6-9.)
+[2026-02-24 13:46:38] [INFO] pages.FreeListing - Navigated back to base URL: https://www.sulekha.com/
+[2026-02-24 13:46:38] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Verify_error_message_on_invalid_number_registration_PASSED_1771920998292.png
+[2026-02-24 13:46:46] [INFO] pages.GymPage - GymPage initialized
+[2026-02-24 13:46:46] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:46:46] [INFO] pages.HomePage - Setting location to: Hyderabad
+[2026-02-24 13:46:49] [INFO] pages.HomePage - Location selected ? input value now: Hyderabad
+[2026-02-24 13:46:49] [INFO] pages.HomePage - Searching for service: Gyms
+[2026-02-24 13:46:50] [INFO] pages.HomePage - Service typed in search box: Gyms
+[2026-02-24 13:46:52] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Gyms
+[2026-02-24 13:46:52] [INFO] pages.GymPage - Attempting to sort by 'Sulekha Score'...
+[2026-02-24 13:46:53] [INFO] pages.GymPage - Clicked sort button (id='sort-btn')
+[2026-02-24 13:46:53] [INFO] pages.GymPage - Selected 'Sulekha Score' (input#sort1)
+[2026-02-24 13:46:54] [INFO] pages.GymPage - Clicked the 'Enquire/Apply' button near sort section
+[2026-02-24 13:46:54] [INFO] pages.GymPage - Results container located after sorting
+[2026-02-24 13:46:55] [INFO] pages.GymPage - Response Time: 30 Mins, Recently Enquired Users: 100+
+[2026-02-24 13:46:55] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Capture_the_Response_Time_and_Recently_Enquired_Users_for_Top_Gym_Listing_PASSED_1771921015244.png
+[2026-02-24 13:53:59] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:54:01] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 13:54:03] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 13:54:03] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 13:54:04] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 13:54:08] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 13:54:08] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 13:54:10] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 13:54:10] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 13:54:11] [INFO] pages.HomePage - Result 1 ? Name: Glove Relocations, Address: Thiruvanmiyur, Chennai, 600041
+[2026-02-24 13:54:11] [INFO] pages.HomePage - Result 2 ? Name: Idea World Wide Packeers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:54:11] [INFO] pages.HomePage - Result 3 ? Name: Sai Cargo Packers & Movers, Address: Kottivakkam, Chennai, 600096
+[2026-02-24 13:54:11] [INFO] pages.HomePage - Result 4 ? Name: Rajdhani Domestic & International Packers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:54:11] [INFO] pages.HomePage - Result 5 ? Name: The Chennai Express, Address: Madhavaram, Chennai, 600060
+[2026-02-24 13:54:12] [INFO] pages.HomePage - Navigated back to base url
+[2026-02-24 13:54:13] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_PASSED_1771921453247.png
+[2026-02-24 13:54:23] [INFO] pages.FreeListing - FreeListing page initialized.
+[2026-02-24 13:54:23] [INFO] pages.FreeListing - 'List Your Business' visible: true
+[2026-02-24 13:54:23] [INFO] pages.FreeListing - Clicking 'List Your Business' link
+[2026-02-24 13:54:26] [INFO] pages.FreeListing - Mobile number input visible: true
+[2026-02-24 13:54:26] [INFO] pages.FreeListing - Typing mobile number: 1234
+[2026-02-24 13:54:26] [INFO] pages.FreeListing - 'Send OTP' button visible: true
+[2026-02-24 13:54:26] [INFO] pages.FreeListing - Clicking 'Send OTP' button
+[2026-02-24 13:54:27] [INFO] pages.FreeListing - Error message element visible: true
+[2026-02-24 13:54:27] [INFO] pages.FreeListing - Captured error message: Enter a valid mobile number (10 digits starting with 6-9.)
+[2026-02-24 13:54:27] [INFO] pages.FreeListing - Navigated back to base URL: https://www.sulekha.com/
+[2026-02-24 13:54:27] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Verify_error_message_on_invalid_number_registration_PASSED_1771921467277.png
+[2026-02-24 13:54:36] [INFO] pages.GymPage - GymPage initialized
+[2026-02-24 13:54:36] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:54:36] [INFO] pages.HomePage - Setting location to: Hyderabad
+[2026-02-24 13:54:38] [INFO] pages.HomePage - Location selected ? input value now: Hyderabad
+[2026-02-24 13:54:38] [INFO] pages.HomePage - Searching for service: Gyms
+[2026-02-24 13:54:39] [INFO] pages.HomePage - Service typed in search box: Gyms
+[2026-02-24 13:54:42] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Gyms
+[2026-02-24 13:54:42] [INFO] pages.GymPage - Attempting to sort by 'Sulekha Score'...
+[2026-02-24 13:54:43] [INFO] pages.GymPage - Clicked sort button (id='sort-btn')
+[2026-02-24 13:54:43] [INFO] pages.GymPage - Selected 'Sulekha Score' (input#sort1)
+[2026-02-24 13:54:43] [INFO] pages.GymPage - Clicked the 'Enquire/Apply' button near sort section
+[2026-02-24 13:54:44] [INFO] pages.GymPage - Results container located after sorting
+[2026-02-24 13:54:44] [INFO] pages.GymPage - Response Time: 30 Mins, Recently Enquired Users: 100+
+[2026-02-24 13:54:45] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Capture_the_Response_Time_and_Recently_Enquired_Users_for_Top_Gym_Listing_PASSED_1771921485098.png
+[2026-02-24 13:54:56] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:54:58] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 13:55:00] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 13:55:00] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 13:55:00] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 13:55:04] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 13:55:04] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 13:55:06] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 13:55:06] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 13:55:08] [INFO] pages.HomePage - Result 1 ? Name: Glove Relocations, Address: Thiruvanmiyur, Chennai, 600041
+[2026-02-24 13:55:08] [INFO] pages.HomePage - Result 2 ? Name: Idea World Wide Packeers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:55:08] [INFO] pages.HomePage - Result 3 ? Name: Sai Cargo Packers & Movers, Address: Kottivakkam, Chennai, 600096
+[2026-02-24 13:55:08] [INFO] pages.HomePage - Result 4 ? Name: Rajdhani Domestic & International Packers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:55:08] [INFO] pages.HomePage - Result 5 ? Name: The Chennai Express, Address: Madhavaram, Chennai, 600060
+[2026-02-24 13:55:10] [INFO] pages.HomePage - Navigated back to base url
+[2026-02-24 13:55:10] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_PASSED_1771921510339.png
+[2026-02-24 13:55:17] [INFO] pages.FreeListing - FreeListing page initialized.
+[2026-02-24 13:55:17] [INFO] pages.FreeListing - 'List Your Business' visible: true
+[2026-02-24 13:55:17] [INFO] pages.FreeListing - Clicking 'List Your Business' link
+[2026-02-24 13:55:20] [INFO] pages.FreeListing - Mobile number input visible: true
+[2026-02-24 13:55:20] [INFO] pages.FreeListing - Typing mobile number: 1234
+[2026-02-24 13:55:20] [INFO] pages.FreeListing - 'Send OTP' button visible: true
+[2026-02-24 13:55:20] [INFO] pages.FreeListing - Clicking 'Send OTP' button
+[2026-02-24 13:55:20] [INFO] pages.FreeListing - Error message element visible: true
+[2026-02-24 13:55:20] [INFO] pages.FreeListing - Captured error message: Enter a valid mobile number (10 digits starting with 6-9.)
+[2026-02-24 13:55:20] [INFO] pages.FreeListing - Navigated back to base URL: https://www.sulekha.com/
+[2026-02-24 13:55:21] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Verify_error_message_on_invalid_number_registration_PASSED_1771921521043.png
+[2026-02-24 13:55:27] [INFO] pages.GymPage - GymPage initialized
+[2026-02-24 13:55:27] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:55:27] [INFO] pages.HomePage - Setting location to: Hyderabad
+[2026-02-24 13:55:29] [INFO] pages.HomePage - Location selected ? input value now: Hyderabad
+[2026-02-24 13:55:29] [INFO] pages.HomePage - Searching for service: Gyms
+[2026-02-24 13:55:30] [INFO] pages.HomePage - Service typed in search box: Gyms
+[2026-02-24 13:55:33] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Gyms
+[2026-02-24 13:55:33] [INFO] pages.GymPage - Attempting to sort by 'Sulekha Score'...
+[2026-02-24 13:55:34] [INFO] pages.GymPage - Clicked sort button (id='sort-btn')
+[2026-02-24 13:55:34] [INFO] pages.GymPage - Selected 'Sulekha Score' (input#sort1)
+[2026-02-24 13:55:34] [INFO] pages.GymPage - Clicked the 'Enquire/Apply' button near sort section
+[2026-02-24 13:55:35] [INFO] pages.GymPage - Results container located after sorting
+[2026-02-24 13:55:36] [INFO] pages.GymPage - Response Time: 30 Mins, Recently Enquired Users: 100+
+[2026-02-24 13:55:36] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Capture_the_Response_Time_and_Recently_Enquired_Users_for_Top_Gym_Listing_PASSED_1771921536182.png
+[2026-02-24 13:57:36] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:57:39] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 13:57:40] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 13:57:40] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 13:57:41] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 13:57:44] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 13:57:44] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 13:57:45] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_FAILED_1771921665158.png
+[2026-02-24 13:58:16] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:58:18] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 13:58:20] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 13:58:20] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 13:58:20] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 13:58:24] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 13:58:24] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 13:58:26] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 13:58:26] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 13:58:28] [INFO] pages.HomePage - Result 1 ? Name: Glove Relocations, Address: Thiruvanmiyur, Chennai, 600041
+[2026-02-24 13:58:28] [INFO] pages.HomePage - Result 2 ? Name: Idea World Wide Packeers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:58:28] [INFO] pages.HomePage - Result 3 ? Name: Sai Cargo Packers & Movers, Address: Kottivakkam, Chennai, 600096
+[2026-02-24 13:58:28] [INFO] pages.HomePage - Result 4 ? Name: Rajdhani Domestic & International Packers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:58:28] [INFO] pages.HomePage - Result 5 ? Name: The Chennai Express, Address: Madhavaram, Chennai, 600060
+[2026-02-24 13:58:29] [INFO] pages.HomePage - Navigated back to base url
+[2026-02-24 13:58:29] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_PASSED_1771921709830.png
+[2026-02-24 13:58:39] [INFO] pages.FreeListing - FreeListing page initialized.
+[2026-02-24 13:58:39] [INFO] pages.FreeListing - 'List Your Business' visible: true
+[2026-02-24 13:58:39] [INFO] pages.FreeListing - Clicking 'List Your Business' link
+[2026-02-24 13:58:42] [INFO] pages.FreeListing - Mobile number input visible: true
+[2026-02-24 13:58:42] [INFO] pages.FreeListing - Typing mobile number: 1234
+[2026-02-24 13:58:42] [INFO] pages.FreeListing - 'Send OTP' button visible: true
+[2026-02-24 13:58:42] [INFO] pages.FreeListing - Clicking 'Send OTP' button
+[2026-02-24 13:58:42] [INFO] pages.FreeListing - Error message element visible: true
+[2026-02-24 13:58:42] [INFO] pages.FreeListing - Captured error message: Enter a valid mobile number (10 digits starting with 6-9.)
+[2026-02-24 13:58:42] [INFO] pages.FreeListing - Navigated back to base URL: https://www.sulekha.com/
+[2026-02-24 13:58:42] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Verify_error_message_on_invalid_number_registration_PASSED_1771921722963.png
+[2026-02-24 13:58:51] [INFO] pages.GymPage - GymPage initialized
+[2026-02-24 13:58:51] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:58:51] [INFO] pages.HomePage - Setting location to: Hyderabad
+[2026-02-24 13:58:54] [INFO] pages.HomePage - Location selected ? input value now: Hyderabad
+[2026-02-24 13:58:54] [INFO] pages.HomePage - Searching for service: Gyms
+[2026-02-24 13:58:54] [INFO] pages.HomePage - Service typed in search box: Gyms
+[2026-02-24 13:58:57] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Gyms
+[2026-02-24 13:58:57] [INFO] pages.GymPage - Attempting to sort by 'Sulekha Score'...
+[2026-02-24 13:58:58] [INFO] pages.GymPage - Clicked sort button (id='sort-btn')
+[2026-02-24 13:58:58] [INFO] pages.GymPage - Selected 'Sulekha Score' (input#sort1)
+[2026-02-24 13:58:59] [INFO] pages.GymPage - Clicked the 'Enquire/Apply' button near sort section
+[2026-02-24 13:59:00] [INFO] pages.GymPage - Results container located after sorting
+[2026-02-24 13:59:00] [INFO] pages.GymPage - Response Time: 30 Mins, Recently Enquired Users: 100+
+[2026-02-24 13:59:00] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Capture_the_Response_Time_and_Recently_Enquired_Users_for_Top_Gym_Listing_PASSED_1771921740398.png
+[2026-02-24 13:59:12] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:59:14] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 13:59:16] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 13:59:16] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 13:59:17] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 13:59:21] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 13:59:21] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 13:59:23] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 13:59:23] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 13:59:25] [INFO] pages.HomePage - Result 1 ? Name: Glove Relocations, Address: Thiruvanmiyur, Chennai, 600041
+[2026-02-24 13:59:25] [INFO] pages.HomePage - Result 2 ? Name: Idea World Wide Packeers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:59:25] [INFO] pages.HomePage - Result 3 ? Name: Sai Cargo Packers & Movers, Address: Kottivakkam, Chennai, 600096
+[2026-02-24 13:59:25] [INFO] pages.HomePage - Result 4 ? Name: Rajdhani Domestic & International Packers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 13:59:25] [INFO] pages.HomePage - Result 5 ? Name: The Chennai Express, Address: Madhavaram, Chennai, 600060
+[2026-02-24 13:59:26] [INFO] pages.HomePage - Navigated back to base url
+[2026-02-24 13:59:27] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_PASSED_1771921767217.png
+[2026-02-24 13:59:34] [INFO] pages.FreeListing - FreeListing page initialized.
+[2026-02-24 13:59:34] [INFO] pages.FreeListing - 'List Your Business' visible: true
+[2026-02-24 13:59:34] [INFO] pages.FreeListing - Clicking 'List Your Business' link
+[2026-02-24 13:59:37] [INFO] pages.FreeListing - Mobile number input visible: true
+[2026-02-24 13:59:37] [INFO] pages.FreeListing - Typing mobile number: 1234
+[2026-02-24 13:59:37] [INFO] pages.FreeListing - 'Send OTP' button visible: true
+[2026-02-24 13:59:37] [INFO] pages.FreeListing - Clicking 'Send OTP' button
+[2026-02-24 13:59:38] [INFO] pages.FreeListing - Error message element visible: true
+[2026-02-24 13:59:38] [INFO] pages.FreeListing - Captured error message: Enter a valid mobile number (10 digits starting with 6-9.)
+[2026-02-24 13:59:38] [INFO] pages.FreeListing - Navigated back to base URL: https://www.sulekha.com/
+[2026-02-24 13:59:38] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Verify_error_message_on_invalid_number_registration_PASSED_1771921778251.png
+[2026-02-24 13:59:45] [INFO] pages.GymPage - GymPage initialized
+[2026-02-24 13:59:45] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 13:59:45] [INFO] pages.HomePage - Setting location to: Hyderabad
+[2026-02-24 13:59:47] [INFO] pages.HomePage - Location selected ? input value now: Hyderabad
+[2026-02-24 13:59:47] [INFO] pages.HomePage - Searching for service: Gyms
+[2026-02-24 13:59:48] [INFO] pages.HomePage - Service typed in search box: Gyms
+[2026-02-24 13:59:50] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Gyms
+[2026-02-24 13:59:51] [INFO] pages.GymPage - Attempting to sort by 'Sulekha Score'...
+[2026-02-24 13:59:51] [INFO] pages.GymPage - Clicked sort button (id='sort-btn')
+[2026-02-24 13:59:52] [INFO] pages.GymPage - Selected 'Sulekha Score' (input#sort1)
+[2026-02-24 13:59:52] [INFO] pages.GymPage - Clicked the 'Enquire/Apply' button near sort section
+[2026-02-24 13:59:53] [INFO] pages.GymPage - Results container located after sorting
+[2026-02-24 13:59:53] [INFO] pages.GymPage - Response Time: 30 Mins, Recently Enquired Users: 100+
+[2026-02-24 13:59:54] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Capture_the_Response_Time_and_Recently_Enquired_Users_for_Top_Gym_Listing_PASSED_1771921794005.png
+[2026-02-24 14:32:43] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 14:32:45] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 14:32:48] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 14:32:48] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 14:32:48] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 14:32:51] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 14:32:51] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 14:32:52] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_FAILED_1771923772241.png
+[2026-02-24 14:33:18] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 14:33:20] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 14:33:22] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 14:33:22] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 14:33:23] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 14:33:27] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 14:33:27] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 14:33:29] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 14:33:29] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 14:33:31] [INFO] pages.HomePage - Result 1 ? Name: Glove Relocations, Address: Thiruvanmiyur, Chennai, 600041
+[2026-02-24 14:33:31] [INFO] pages.HomePage - Result 2 ? Name: Idea World Wide Packeers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 14:33:31] [INFO] pages.HomePage - Result 3 ? Name: Sai Cargo Packers & Movers, Address: Kottivakkam, Chennai, 600096
+[2026-02-24 14:33:31] [INFO] pages.HomePage - Result 4 ? Name: Rajdhani Domestic & International Packers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 14:33:31] [INFO] pages.HomePage - Result 5 ? Name: The Chennai Express, Address: Madhavaram, Chennai, 600060
+[2026-02-24 14:33:32] [INFO] pages.HomePage - Navigated back to base url
+[2026-02-24 14:33:33] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_PASSED_1771923813007.png
+[2026-02-24 14:33:42] [INFO] pages.FreeListing - FreeListing page initialized.
+[2026-02-24 14:33:42] [INFO] pages.FreeListing - 'List Your Business' visible: true
+[2026-02-24 14:33:42] [INFO] pages.FreeListing - Clicking 'List Your Business' link
+[2026-02-24 14:33:45] [INFO] pages.FreeListing - Mobile number input visible: true
+[2026-02-24 14:33:45] [INFO] pages.FreeListing - Typing mobile number: 1234
+[2026-02-24 14:33:46] [INFO] pages.FreeListing - 'Send OTP' button visible: true
+[2026-02-24 14:33:46] [INFO] pages.FreeListing - Clicking 'Send OTP' button
+[2026-02-24 14:33:46] [INFO] pages.FreeListing - Error message element visible: true
+[2026-02-24 14:33:46] [INFO] pages.FreeListing - Captured error message: Enter a valid mobile number (10 digits starting with 6-9.)
+[2026-02-24 14:33:46] [INFO] pages.FreeListing - Navigated back to base URL: https://www.sulekha.com/
+[2026-02-24 14:33:46] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Verify_error_message_on_invalid_number_registration_PASSED_1771923826524.png
+[2026-02-24 14:33:55] [INFO] pages.GymPage - GymPage initialized
+[2026-02-24 14:33:55] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 14:33:55] [INFO] pages.HomePage - Setting location to: Hyderabad
+[2026-02-24 14:33:57] [INFO] pages.HomePage - Location selected ? input value now: Hyderabad
+[2026-02-24 14:33:57] [INFO] pages.HomePage - Searching for service: Gyms
+[2026-02-24 14:33:57] [INFO] pages.HomePage - Service typed in search box: Gyms
+[2026-02-24 14:34:01] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Gyms
+[2026-02-24 14:34:01] [INFO] pages.GymPage - Attempting to sort by 'Sulekha Score'...
+[2026-02-24 14:34:02] [INFO] pages.GymPage - Clicked sort button (id='sort-btn')
+[2026-02-24 14:34:02] [INFO] pages.GymPage - Selected 'Sulekha Score' (input#sort1)
+[2026-02-24 14:34:03] [INFO] pages.GymPage - Clicked the 'Enquire/Apply' button near sort section
+[2026-02-24 14:34:04] [INFO] pages.GymPage - Results container located after sorting
+[2026-02-24 14:34:04] [INFO] pages.GymPage - Response Time: 30 Mins, Recently Enquired Users: 100+
+[2026-02-24 14:34:04] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Capture_the_Response_Time_and_Recently_Enquired_Users_for_Top_Gym_Listing_PASSED_1771923844501.png
+[2026-02-24 14:34:16] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 14:34:18] [INFO] pages.HomePage - Setting location to: Chennai
+[2026-02-24 14:34:20] [INFO] pages.HomePage - Location selected ? input value now: Chennai
+[2026-02-24 14:34:20] [INFO] pages.HomePage - Searching for service: Car Transport
+[2026-02-24 14:34:21] [INFO] pages.HomePage - Service typed in search box: Car Transport
+[2026-02-24 14:34:24] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Car Transport
+[2026-02-24 14:34:24] [INFO] pages.HomePage - Sorting results by: Reviews
+[2026-02-24 14:34:26] [INFO] pages.HomePage - Applied 'Reviews' sort successfully.
+[2026-02-24 14:34:26] [INFO] pages.HomePage - Capturing results with rating > 4.0 and reviews > 20
+[2026-02-24 14:34:29] [INFO] pages.HomePage - Result 1 ? Name: Glove Relocations, Address: Thiruvanmiyur, Chennai, 600041
+[2026-02-24 14:34:29] [INFO] pages.HomePage - Result 2 ? Name: Idea World Wide Packeers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 14:34:29] [INFO] pages.HomePage - Result 3 ? Name: Sai Cargo Packers & Movers, Address: Kottivakkam, Chennai, 600096
+[2026-02-24 14:34:29] [INFO] pages.HomePage - Result 4 ? Name: Rajdhani Domestic & International Packers & Movers, Address: Puzhal, Chennai, 600066
+[2026-02-24 14:34:29] [INFO] pages.HomePage - Result 5 ? Name: The Chennai Express, Address: Madhavaram, Chennai, 600060
+[2026-02-24 14:34:30] [INFO] pages.HomePage - Navigated back to base url
+[2026-02-24 14:34:30] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Find_highly_rated_Car_Transport_services_in_Chennai_PASSED_1771923870549.png
+[2026-02-24 14:34:38] [INFO] pages.FreeListing - FreeListing page initialized.
+[2026-02-24 14:34:38] [INFO] pages.FreeListing - 'List Your Business' visible: true
+[2026-02-24 14:34:38] [INFO] pages.FreeListing - Clicking 'List Your Business' link
+[2026-02-24 14:34:41] [INFO] pages.FreeListing - Mobile number input visible: true
+[2026-02-24 14:34:41] [INFO] pages.FreeListing - Typing mobile number: 1234
+[2026-02-24 14:34:41] [INFO] pages.FreeListing - 'Send OTP' button visible: true
+[2026-02-24 14:34:41] [INFO] pages.FreeListing - Clicking 'Send OTP' button
+[2026-02-24 14:34:41] [INFO] pages.FreeListing - Error message element visible: true
+[2026-02-24 14:34:41] [INFO] pages.FreeListing - Captured error message: Enter a valid mobile number (10 digits starting with 6-9.)
+[2026-02-24 14:34:41] [INFO] pages.FreeListing - Navigated back to base URL: https://www.sulekha.com/
+[2026-02-24 14:34:42] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Verify_error_message_on_invalid_number_registration_PASSED_1771923882018.png
+[2026-02-24 14:34:48] [INFO] pages.GymPage - GymPage initialized
+[2026-02-24 14:34:48] [INFO] pages.HomePage - HomePage initialized (explicitWait=10s)
+[2026-02-24 14:34:48] [INFO] pages.HomePage - Setting location to: Hyderabad
+[2026-02-24 14:34:50] [INFO] pages.HomePage - Location selected ? input value now: Hyderabad
+[2026-02-24 14:34:50] [INFO] pages.HomePage - Searching for service: Gyms
+[2026-02-24 14:34:51] [INFO] pages.HomePage - Service typed in search box: Gyms
+[2026-02-24 14:34:54] [INFO] pages.HomePage - Clicked on a relevant suggestion for: Gyms
+[2026-02-24 14:34:54] [INFO] pages.GymPage - Attempting to sort by 'Sulekha Score'...
+[2026-02-24 14:34:55] [INFO] pages.GymPage - Clicked sort button (id='sort-btn')
+[2026-02-24 14:34:55] [INFO] pages.GymPage - Selected 'Sulekha Score' (input#sort1)
+[2026-02-24 14:34:55] [INFO] pages.GymPage - Clicked the 'Enquire/Apply' button near sort section
+[2026-02-24 14:34:56] [INFO] pages.GymPage - Results container located after sorting
+[2026-02-24 14:34:56] [INFO] pages.GymPage - Response Time: 30 Mins, Recently Enquired Users: 100+
+[2026-02-24 14:34:56] [INFO] hooks.Hooks - Screenshot saved: C:\Users\2462012\Downloads\SulekhaAutomation_Final\SulekhaAutomation 2\SulekhaAutomation\screenshots\Capture_the_Response_Time_and_Recently_Enquired_Users_for_Top_Gym_Listing_PASSED_1771923896899.png

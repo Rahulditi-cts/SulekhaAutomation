@@ -1,0 +1,27 @@
+<!--<?xml version="1.0" encoding="UTF-8"?>-->
+<!--<extentreports>-->
+<!--    <configuration>-->
+<!--        <encoding>utf-8</encoding>-->
+<!--        <protocol>https</protocol>-->
+<!--        <theme>dark</theme>-->
+<!--        <timelineEnabled>true</timelineEnabled>-->
+
+<!--        <reportName>Sulekha Automation </reportName>-->
+<!--        <documentTitle>Sulekha E2E </documentTitle>-->
+
+<!--        &lt;!&ndash; Optional CSS/JS customizations &ndash;&gt;-->
+<!--        <css>.badge-primary{background-color:#7c3aed}</css>-->
+<!--        <js>console.log('Extent report loaded');</js>-->
+<!--    </configuration>-->
+<!--</extentreports>-->
+
+<extentreports>
+    <configuration>
+        <theme>standard</theme> <!-- standard or dark -->
+        <encoding>utf-8</encoding>
+        <documentTitle>Automation Report</documentTitle>
+        <reportName>Sulekha Automation</reportName>
+        <timelineEnabled>true</timelineEnabled>
+        <protocol>https</protocol>
+    </configuration>
+</extentreports>
